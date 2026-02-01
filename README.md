@@ -57,18 +57,6 @@ Online food delivery platform with real-time order tracking, payment integration
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Shobhits1&show_icons=true&theme=radical&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Shobhits1&layout=compact&theme=radical&hide_border=true)
-
-</div>
-
----
-
 <div align="center">
 
 **⭐ Star my repositories if you find them helpful!**
